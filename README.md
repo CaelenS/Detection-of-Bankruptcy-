@@ -1,5 +1,40 @@
 # Detection-of-Bankruptcy-
+### Project Summary
 Machine learning project CSCI 3052U group 22
+
+The task of this project was to investigate how far in advance machine learning models can predict corporate bankruptcy. The models compared are: a majority classifier model, Logistic Regression model, Class-Weighted Descision Tree model, and a Random Forest model. The headline result is main_results_figure.png in results/milestone5.
+
+### Environment Setup
+The requirements to setup the evironment for this project are: Python 3.13.15, pandas 3.0.6,NumPy 2.5.3, SciPy 1.18.1, scikit-learn 1.9.1, and Matplotlib 3.11.2. This project was run on windows with no external hardware other then a consumer-grade laptop/computer. To download install the requirements, use `pip install -r requirements.txt` from the project root. 
+
+### Data Setup
+[Polish Companies Bankruptcy](https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data),[DOI](10.24432/C5F600)
+This dataset is licensed under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode) license. This allows for the sharing and adaptation of the datasets for any purpose, provided that the appropriate credit is given. 
+
+In order to download the dataset, you can clone the repository as that will contain both the raw and cleaned data. If you wish to process/prepare the data once more, run 
+
+`python data_cleaning.ipynb --project root`
+
+### Main Result Regeneration
+The results package is stored in results/milestone5. The experiment log records every validation candidate and final test run, including parameters, metrics, runtime, and the split used. The random seed was 42, the selection metric was PR-AUC, and 1,000 bootstrap samples were used.
+
+From the repository root, run the following command using the cleaned data
+included in the repository.
+
+`python milestone5_experiments.py  --project-root`
+
+The regeneration was verified with Python 3.13.15, pandas 3.0.6,
+NumPy 2.5.3, SciPy 1.18.1, scikit-learn 1.9.1, and Matplotlib 3.11.2.
+The script writes CSV tables, PNG figures, and run metadata to
+results/milestone5. The main test metrics and confidence
+intervals are in main_test_results.csv and
+bootstrap_confidence_intervals.csv, respectively. The main
+figure is main_results_figure.png.
+
+### Expected Output
+The expected output that containts the evaluation of both primary metrics on each prediction horizon should look like this ![main_results_figure.png](results/milestone5/main_results_figure.png)
+This result can be located in results/milestone5/main_results_figure.png to confirm a successful run.
+
 
 # Dataset Information:
 [Polish Companies Bankruptcy](https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data),[DOI](10.24432/C5F600)
