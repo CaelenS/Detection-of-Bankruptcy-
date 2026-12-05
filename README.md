@@ -11,9 +11,7 @@ The requirements to setup the evironment for this project are: Python 3.13.15, p
 [Polish Companies Bankruptcy](https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data),[DOI](10.24432/C5F600)
 This dataset is licensed under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode) license. This allows for the sharing and adaptation of the datasets for any purpose, provided that the appropriate credit is given. 
 
-In order to download the dataset, you can clone the repository as that will contain both the raw and cleaned data. If you wish to process/prepare the data once more, run 
-
-`python data_cleaning.ipynb --project root`
+In order to download the dataset, you can clone the repository as that will contain both the raw and cleaned data.
 
 ### Main Result Regeneration
 The results package is stored in results/milestone5. The experiment log records every validation candidate and final test run, including parameters, metrics, runtime, and the split used. The random seed was 42, the selection metric was PR-AUC, and 1,000 bootstrap samples were used.
